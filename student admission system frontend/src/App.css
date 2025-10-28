@@ -1,0 +1,111 @@
+body {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  padding: 0;
+  background-color: #1c1c1c;
+}
+.app > h1 {
+  background-color: #1c1c1c;
+  color: #cacdcc;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.heading {
+  font-size: 50px;
+  font-weight: 800;
+  color: #e7dfdf;
+  text-align: center;
+  width: auto;
+  padding: 50px;
+}
+.card {
+  background-color: #6c6767;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding-top: 20px;
+  padding-bottom: 20px;
+  width: 50%;
+  margin: 30px;
+}
+
+.container2 {
+  background-color: rgb(41, 40, 40);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+  .form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+  input {
+    padding: 12px 100px 12px 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+  }
+  input:focus {
+    outline: none;
+    border: #000000 2px solid;
+    box-shadow: 0 0 5px rgba(48, 54, 48, 0.939);
+    transition: 0.3s ease;
+    color: #000;
+  }
+  .btn {
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+  }
+
+  button {
+    padding: 12px;
+    background-color: rgb(41, 40, 40);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 40%;
+  }
+  button:hover {
+    background-color: rgb(72, 70, 70);
+  }
+  label {
+    font-size: 18px;
+    color: #fffbfb;
+    font-weight: bold;
+  }
+  .success-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+
+    background-color: #e6ffe6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    animation: fadeIn 0.5s ease-in-out;
+  }
+
+  .success-msg {
+    background-color: #d1fae5;
+    color: #065f46;
+    border: 2px solid #10b981;
+    border-radius: 16px;
+    padding: 40px 60px;
+    font-size: 24px;
+    font-weight: bold;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    text-align: center;
+  }
